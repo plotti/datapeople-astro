@@ -15,7 +15,7 @@ draft: true
   <source src="/blog/ozean-der-musik-tour.mp4" type="video/mp4">
 </video>
 
-*Eine Minute durch den Ozean: scrollen, in der Leiste Hip Hop antippen, abtauchen, Drake antippen, zum Nachbar-Genre gleiten, auftauchen, Seeed über die Suche finden, ein eigenes Lied aus dem Panel ansteuern und dort abtauchen. Der Ton ist Unterwasser-Ambiente, die Musik der App läuft nur in der App.*
+*Eine Minute durch den Ozean, mit dem Ton, den die App spielt: ab Sekunde 31 Drake, «IDGAF (feat. Yeat)», als 30-Sekunden-Preview von Spotify, ab Sekunde 69 mein eigenes Herz, Mr. Probz' «Waves (:DARREN Remix)», als Deezer-Preview. Dazwischen leises Unterwasser-Ambiente. Ablauf: scrollen, in der Leiste Hip Hop antippen, abtauchen, Drake antippen, zum Nachbar-Genre gleiten, auftauchen, Seeed über die Suche finden, im Panel ein eigenes Lied ansteuern und abspielen.*
 
 Wer [Every Noise at Once](https://everynoise.com) kennt, weiss, was ich meine: eine einzige Webseite mit 6291
 Musikgenres, jedes als farbiges Wort irgendwo auf einer riesigen Fläche. Oben elektronisch, unten akustisch,
