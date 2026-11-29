@@ -6,7 +6,7 @@ readTime: 17
 category: "Machine Learning"
 tags: ["Scraping", "LLM", "Tokens", "Kostenoptimierung", "Crawl4AI", "Firecrawl", "Claude Code", "Laya"]
 cover: "../../assets/blog/token-scraping-cover.png"
-draft: false
+draft: true
 ---
 
 
