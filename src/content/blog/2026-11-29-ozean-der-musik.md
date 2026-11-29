@@ -11,6 +11,12 @@ draft: true
 
 **Stand:** November 2026 · **Autor:** Thomas Ebermann · **Lesedauer:** ca. 8 Minuten
 
+<video controls preload="metadata" playsinline poster="/blog/ozean-der-musik-tour-poster.jpg" style="width:100%;border-radius:12px;margin:0 0 1.5rem">
+  <source src="/blog/ozean-der-musik-tour.mp4" type="video/mp4">
+</video>
+
+*40 Sekunden durch den Ozean: scrollen, in der Leiste Hip Hop antippen, abtauchen, einen Künstler antippen, zum Nachbar-Genre gleiten, auftauchen, ein eigenes Lied aus dem Panel ansteuern. Ton an.*
+
 Wer [Every Noise at Once](https://everynoise.com) kennt, weiss, was ich meine: eine einzige Webseite mit 6291
 Musikgenres, jedes als farbiges Wort irgendwo auf einer riesigen Fläche. Oben elektronisch, unten akustisch,
 links dicht und atmosphärisch, rechts spitz und tanzbar. [Glenn McDonald](https://furia.com) hat das bei Spotify
