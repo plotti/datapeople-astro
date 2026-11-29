@@ -8,7 +8,7 @@ import landscapeCover from "../../assets/blog/ai-agent-tooling-landscape.png";
 import tvSchweizCover from "../../assets/blog/tv-schweiz-altersschere.png";
 import digitaleSchweizCover from "../../assets/blog/digitale-schweiz-digimonitor.png";
 
-const collectionPosts = (await getCollection("blog", ({ data }) => !data.draft)).map(p => ({
+const collectionPosts = (await getCollection("blog", ({ data }) => !data.draft || import.meta.env.DEV)).map(p => ({
   ...p,
   href: `/blog/${p.id}/`,
 }));
