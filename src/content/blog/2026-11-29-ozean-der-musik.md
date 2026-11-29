@@ -15,7 +15,7 @@ draft: true
   <source src="/blog/ozean-der-musik-tour.mp4" type="video/mp4">
 </video>
 
-*Knapp anderthalb Minuten durch den Ozean, live aufgenommen am Tablet, mit dem Ton, den die App spielt: 30-Sekunden-Previews von Spotify und Deezer. Scrolling in der Gesamtkarte, Genre antippen, abtauchen, eigene Lieder aus dem Panel ansteuern. Kopfhörer oder gute Lautsprecher empfohlen.*
+*Zwei Minuten durch den Ozean, live aufgenommen am Tablet, mit dem Ton, den die App spielt: 30-Sekunden-Previews von Spotify und Deezer. Scrolling in der Gesamtkarte, Genre antippen, abtauchen, eigene Lieder aus dem Panel ansteuern. Kopfhörer oder gute Lautsprecher empfohlen.*
 
 Wer [Every Noise at Once](https://everynoise.com) kennt, weiss, was ich meine: eine einzige Webseite mit 6291
 Musikgenres, jedes als farbiges Wort irgendwo auf einer riesigen Fläche. Oben elektronisch, unten akustisch,
