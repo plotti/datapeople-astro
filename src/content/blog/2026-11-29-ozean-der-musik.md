@@ -15,7 +15,7 @@ draft: true
   <source src="/blog/ozean-der-musik-tour.mp4" type="video/mp4">
 </video>
 
-*40 Sekunden durch den Ozean: scrollen, in der Leiste Hip Hop antippen, abtauchen, einen Künstler antippen, zum Nachbar-Genre gleiten, auftauchen, ein eigenes Lied aus dem Panel ansteuern. Ton an.*
+*Eine Minute durch den Ozean: scrollen, in der Leiste Hip Hop antippen, abtauchen, Drake antippen, zum Nachbar-Genre gleiten, auftauchen, Seeed über die Suche finden, ein eigenes Lied aus dem Panel ansteuern und dort abtauchen. Der Ton ist Unterwasser-Ambiente, die Musik der App läuft nur in der App.*
 
 Wer [Every Noise at Once](https://everynoise.com) kennt, weiss, was ich meine: eine einzige Webseite mit 6291
 Musikgenres, jedes als farbiges Wort irgendwo auf einer riesigen Fläche. Oben elektronisch, unten akustisch,
