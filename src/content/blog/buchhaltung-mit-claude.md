@@ -6,7 +6,6 @@ readTime: 11
 category: "KI Tools"
 tags: ["Claude", "Buchhaltung", "KMU", "LibreOffice", "Automatisierung"]
 cover: "../../assets/blog/buchhaltung-mit-claude-cover.png"
-draft: true
 ---
 
 **Stand:** November 2026 · **Autor:** Thomas Ebermann · **Lesedauer:** ca. 11 Minuten
