@@ -1,7 +1,6 @@
 ---
 title: "Vom Think Tank zur One-Man-Show: wie ich mit einem Claude-Skill faktenbasierte YouTube-Videos mache"
 description: "Für ein recherchiertes Erklärvideo hätte man früher ein ganzes Team gebraucht: Leute, die Studien lesen und verdichten, Grafiker, Faktenchecker, eine Autorin fürs Skript, jemanden für die O-Töne, einen Cutter für den Rohschnitt. Am Beispiel meines Videos «Krise der liberalen Demokratie?» zeige ich Schritt für Schritt, was Claude besorgt, geprüft, gebaut und mit mir iteriert hat, und wie daraus ein generischer, frei verfügbarer Skill wurde."
-draft: true
 pubDate: 2026-11-17T21:30:00+01:00
 readTime: 14
 category: "KI Tools"
