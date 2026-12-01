@@ -6,7 +6,6 @@ readTime: 8
 category: "Data Engineering"
 tags: ["Every Noise at Once", "Musik", "Visualisierung", "Scraping", "Deezer", "Spotify", "Touch", "Canvas"]
 cover: "../../assets/blog/ozean-der-musik-cover.png"
-draft: true
 ---
 
 **Stand:** November 2026 · **Autor:** Thomas Ebermann · **Lesedauer:** ca. 8 Minuten
