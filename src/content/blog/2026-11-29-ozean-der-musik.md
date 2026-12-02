@@ -55,19 +55,16 @@ Ich hatte das Ding zuerst gebaut, wie ich Dinge baue: Hover-Tooltips, Scrollrad 
 Hover, ein Wort in 12 Pixeln trifft kein Finger, und wenn man daneben tippt, passiert nichts oder das Falsche.
 Ein Kind gibt dir genau einen Versuch.
 
-Gedacht hatte ich den Prototyp eigentlich für meine Kinder, beide 9: Sie sollten darin selbst auf Entdeckungsreise
-gehen. Spannend fanden sie es, aber nach fünf Minuten war der Spass vorbei. Am Interface lag das weniger als an der
-Musik selbst. So viel davon, und so vieles so seltsam, dass sie erst einmal überfordert waren.
-
-Ganz anders die 15-jährige Tochter eines Kollegen. Sie ist mit der Webversion über eine Stunde abgetaucht und fand es
-genial. Sie macht selbst Musik und wusste zu schätzen, dass man sich von einem Genre aus immer tiefer in die
-Subgenres graben kann.
-
 Die Regel, die am Ende übrig blieb, passt in einen Satz: **Tippen ist nie falsch.** Wörter, die zu klein für
 einen Finger sind, werden gedimmt, und ein Tipp dorthin zoomt die Karte genau an dieser Stelle heran. Leuchtende
 Wörter sind antippbar, getroffen wird das nächstgelegene im Umkreis von 36 Pixeln. Antippen heisst Hören: Das
 Genre spielt sofort, unten erscheint eine Karte mit Beispielsong und einem einzigen grossen Knopf. Alles, was man
-drücken kann, ist mindestens 44 Pixel gross.
+drücken kann, ist mindestens 44 Pixel gross. Gedacht hatte ich den Prototyp eigentlich für meine Kinder, beide 9:
+Sie sollten darin selbst auf Entdeckungsreise gehen. Spannend fanden sie es, aber nach fünf Minuten war der Spass
+vorbei. Am Interface lag das weniger als an der Musik selbst. So viel davon, und so vieles so seltsam, dass sie
+erst einmal überfordert waren. Ganz anders die 15-jährige Tochter eines Kollegen: Sie ist mit der Webversion über
+eine Stunde abgetaucht und fand es genial. Sie macht selbst Musik und wusste zu schätzen, dass man sich von einem
+Genre aus immer tiefer in die Subgenres graben kann.
 
 Und die Metapher. Die erste Version war Weltraum, Warp-Effekt mit Lichtstreifen. Daraus wurde eine Tauchfahrt:
 Die Karte ist das Mittelwasser, die Künstler eines Genres sind die Tiefsee, der Knopf heisst „Abtauchen", zurück
@@ -82,7 +79,7 @@ obwohl man die Karte nicht sieht.
 ## Die eigentliche Challenge: Wo liegt meine Musik?
 
 Jetzt zur Daten-Hälfte. Ich habe bei Deezer 1913 Lieblingslieder von 1159 Artists, exportiert als CSV über
-TuneMyMusic. Die Frage klingt einfach: Zu welchem Genre gehört jeder dieser Artists, damit ich ihn als Punkt auf
+[TuneMyMusic](https://www.tunemymusic.com). Die Frage klingt einfach: Zu welchem Genre gehört jeder dieser Artists, damit ich ihn als Punkt auf
 die Karte setzen kann?
 
 Tja, wo kriegt man das her? Die Spotify-API liefert seit dem grossen Kahlschlag Ende 2024 praktisch keine
