@@ -60,7 +60,7 @@ einen Finger sind, werden gedimmt, und ein Tipp dorthin zoomt die Karte genau an
 Wörter sind antippbar, getroffen wird das nächstgelegene im Umkreis von 36 Pixeln. Antippen heisst Hören: Das
 Genre spielt sofort, unten erscheint eine Karte mit Beispielsong und einem einzigen grossen Knopf. Alles, was man
 drücken kann, ist mindestens 44 Pixel gross. Gedacht hatte ich den Prototyp eigentlich für meine Kinder, beide 9:
-Sie sollten darin selbst auf Entdeckungsreise gehen. Spannend fanden sie es, aber nach fünf Minuten war der Spass
+Sie sollten darin selbst herumstöbern. Spannend fanden sie es, aber nach fünf Minuten war der Spass
 vorbei. Am Interface lag das weniger als an der Musik selbst. So viel davon, und so vieles so seltsam, dass sie
 erst einmal überfordert waren. Ganz anders die 15-jährige Tochter eines Kollegen: Sie ist mit der Webversion über
 eine Stunde abgetaucht und fand es genial. Sie macht selbst Musik und wusste zu schätzen, dass man sich von einem
@@ -168,27 +168,28 @@ liegt das" reicht es.
 2. **Die Daten sind da, aber nicht dort, wo man sucht.** Keine API liefert heute Genres pro Artist in dieser
    Tiefe. 6291 statische HTML-Seiten tun es, und die Nachbarn eines Künstlers verraten sein Genre, auch wenn er
    selbst nirgends steht.
-3. **Wer es nutzt, entscheidet, ob es funktioniert.** Für meine Kinder war das Interface gut genug, die Musik war
-   ihnen zu viel. Für eine 15-Jährige, die selbst Musik macht, war es eine Stunde Abtauchen. Dasselbe Werkzeug,
-   zwei völlig verschiedene Erlebnisse.
-4. **Mit AI visualisiert man Daten, die man früher nie angefasst hätte.** 6291 Genres mit all ihren Artists und
-   meine 1913 Lieblingslieder in einer Oberfläche, die man mit dem Finger erkundet. Das ist kein Dashboard mit
-   KPIs und Filtern, das ist eine eigene kleine Welt für einen einzigen Datensatz. Ein Korpus dieser Grösse
-   begehbar zu machen, war früher ein Projekt für ein Team und ein halbes Jahr. Jetzt ist es ein paar Abende.
+3. **Wer es nutzt, entscheidet, ob es funktioniert.** Meine Kinder kamen mit der Bedienung zurecht, aber die
+   Musik war ihnen zu viel. Die 15-Jährige, die selbst Musik macht, ist eine Stunde darin abgetaucht. Das
+   Werkzeug war dasselbe, nur die Frage, mit der sie gekommen sind, war eine andere.
+4. **Mit AI kann man Datenmengen begehbar machen, an die man sich allein früher nicht herangewagt hätte.**
+   6291 Genres mit all ihren Artists und meine 1913 Lieblingslieder liegen jetzt in einer Oberfläche, die man
+   mit dem Finger erkundet. Ein Dashboard mit KPIs und Filtern hätte daraus eine Tabelle gemacht. Hier ist es so
+   eine Art eigene Welt für einen einzigen Datensatz, und dass ich die allein bauen konnte, hat mich ehrlich
+   gesagt selbst überrascht.
 
 Für mich gehört das in dieselbe Kategorie wie mein Text darüber, dass
-[2030 jeder sein eigenes User Interface hat](/blog/eigene-user-interface-2030/): Statt dass alle durch dieselbe
-Standardoberfläche schauen, baut man sich mit AI die Oberfläche, die zur eigenen Frage passt. Hier ist die Frage
-«Wo liegt meine Musik?», und die Antwort ist ein Ozean zum Durchtauchen.
+[2030 jeder sein eigenes User Interface hat](/blog/eigene-user-interface-2030/). Die Idee dahinter ist dieselbe:
+Mit AI baut sich jeder die Oberfläche, die zu seiner Frage passt. Hier war die Frage „Wo liegt meine Musik?",
+und die Antwort ist ein Ozean zum Durchtauchen.
 
 Ich würde mein Geld darauf wetten, dass die Every-Noise-Daten noch ein paar Jahre die beste Genre-Karte bleiben,
 die es gibt, obwohl sie seit 2023 niemand mehr pflegt. Und damit das klar ist: Die Karte, die Daten, die
 Genre-Taxonomie, die Idee, das ist alles Glenn McDonalds Arbeit. Ich habe eine andere Oberfläche drumherum
 gebaut. Wer das Original noch nie gesehen hat, sollte zuerst [dorthin](https://everynoise.com).
 
-**[👉 Selbst abtauchen: ozean-der-musik.fly.dev](https://ozean-der-musik.fly.dev/)**
+**[Selbst abtauchen: ozean-der-musik.fly.dev](https://ozean-der-musik.fly.dev/)**
 
-Alles ist Open Source: Der ganze Code, der Scraper und die Aufbereitung der Daten liegen auf GitHub unter
-[plotti/ozean-der-musik](https://github.com/plotti/ozean-der-musik). Forkt es, legt eure eigene Sammlung drauf,
-baut eure eigene Variante. Ich bin gespannt, wo eure Musik im Ozean liegt, und freue mich auf eure Kommentare
-und Anregungen!
+Alles ist Open Source: Code, Scraper und Datenaufbereitung liegen auf GitHub unter
+[plotti/ozean-der-musik](https://github.com/plotti/ozean-der-musik). Wer will, kann es forken und die eigene
+Sammlung drauflegen. Ich bin gespannt, wo eure Musik im Ozean liegt. Ich freue mich auf eure Kommentare und
+Anregungen!
