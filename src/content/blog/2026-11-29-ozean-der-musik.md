@@ -6,6 +6,7 @@ readTime: 8
 category: "Data Engineering"
 tags: ["Every Noise at Once", "Musik", "Visualisierung", "Scraping", "Deezer", "Spotify", "Touch", "Canvas"]
 cover: "../../assets/blog/ozean-der-musik-cover.png"
+hideCover: true
 ---
 
 **Stand:** November 2026 · **Autor:** Thomas Ebermann · **Lesedauer:** ca. 8 Minuten
@@ -46,8 +47,6 @@ Die zweite Version ist näher am Original: die ganze Karte als Scroll-Fläche, s
 hat, plus rechts eine Leiste mit 32 Hauptgenres von techno bis classical. Tipp darauf fliegt an die Stelle, und
 die Leiste markiert mit, welches Genre gerade im Bild ist. Die 32 habe ich kuratiert statt nach Popularität
 gewählt, sonst kämen fast alle aus dem oberen Drittel.
-
-![Die Genre-Karte als Ozean: Hip Hop im Zentrum, rechts die Leiste mit 32 Hauptgenres, unten die Karte mit Beispielsong und dem Knopf Abtauchen](../../assets/blog/ozean-der-musik-cover.png)
 
 ## Tippen ist nie falsch
 

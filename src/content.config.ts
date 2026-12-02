@@ -15,6 +15,8 @@ const blog = defineCollection({
       thumb: image().optional(),
       series: z.string().optional(),
       draft: z.boolean().default(false),
+      // Cover nur in Übersicht und Vorschau zeigen, nicht oben im Post (z. B. wenn ein Video folgt)
+      hideCover: z.boolean().default(false),
     }),
 });
 

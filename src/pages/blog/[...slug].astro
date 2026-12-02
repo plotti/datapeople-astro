@@ -70,17 +70,19 @@ const dateFormat = new Intl.DateTimeFormat("de-CH", {
       </p>
 
       <!-- Cover image -->
-      <div
-        class="mb-16 overflow-hidden rounded-[var(--radius-card)] bg-[var(--color-surface)]"
-      >
-        <Image
-          src={post.data.cover}
-          alt={post.data.title}
-          widths={[640, 960, 1280, 1600]}
-          sizes="(min-width: 768px) 720px, 100vw"
-          class="aspect-[16/9] w-full object-cover"
-        />
-      </div>
+      {!post.data.hideCover && (
+        <div
+          class="mb-16 overflow-hidden rounded-[var(--radius-card)] bg-[var(--color-surface)]"
+        >
+          <Image
+            src={post.data.cover}
+            alt={post.data.title}
+            widths={[640, 960, 1280, 1600]}
+            sizes="(min-width: 768px) 720px, 100vw"
+            class="aspect-[16/9] w-full object-cover"
+          />
+        </div>
+      )}
 
       <!-- Body -->
       <div class="prose-blog measure-none">
