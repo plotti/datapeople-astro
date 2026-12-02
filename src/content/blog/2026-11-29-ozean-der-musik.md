@@ -55,8 +55,13 @@ Ich hatte das Ding zuerst gebaut, wie ich Dinge baue: Hover-Tooltips, Scrollrad 
 Hover, ein Wort in 12 Pixeln trifft kein Finger, und wenn man daneben tippt, passiert nichts oder das Falsche.
 Ein Kind gibt dir genau einen Versuch.
 
-[HIER DEINE BEOBACHTUNG VOM TEST MIT DEN KINDERN: wer, was passiert ist, woran es gescheitert ist. Zwei, drei
-Sätze.]
+Gedacht hatte ich den Prototyp eigentlich für meine Kinder, beide 9: Sie sollten darin selbst auf Entdeckungsreise
+gehen. Spannend fanden sie es, aber nach fünf Minuten war der Spass vorbei. Am Interface lag das weniger als an der
+Musik selbst. So viel davon, und so vieles so seltsam, dass sie erst einmal überfordert waren.
+
+Ganz anders die 15-jährige Tochter eines Kollegen. Sie ist mit der Webversion über eine Stunde abgetaucht und fand es
+genial. Sie macht selbst Musik und wusste zu schätzen, dass man sich von einem Genre aus immer tiefer in die
+Subgenres graben kann.
 
 Die Regel, die am Ende übrig blieb, passt in einen Satz: **Tippen ist nie falsch.** Wörter, die zu klein für
 einen Finger sind, werden gedimmt, und ein Tipp dorthin zoomt die Karte genau an dieser Stelle heran. Leuchtende
