@@ -168,13 +168,27 @@ liegt das" reicht es.
 2. **Die Daten sind da, aber nicht dort, wo man sucht.** Keine API liefert heute Genres pro Artist in dieser
    Tiefe. 6291 statische HTML-Seiten tun es, und die Nachbarn eines Künstlers verraten sein Genre, auch wenn er
    selbst nirgends steht.
-3. **Ein Kind ist der bessere Usability-Test als jede Heuristik.** Jede Vereinfachung, die ich für ein Kind
-   gemacht habe, hat die App auch für mich besser gemacht.
+3. **Wer es nutzt, entscheidet, ob es funktioniert.** Für meine Kinder war das Interface gut genug, die Musik war
+   ihnen zu viel. Für eine 15-Jährige, die selbst Musik macht, war es eine Stunde Abtauchen. Dasselbe Werkzeug,
+   zwei völlig verschiedene Erlebnisse.
+4. **Mit AI visualisiert man Daten, die man früher nie angefasst hätte.** 6291 Genres mit all ihren Artists und
+   meine 1913 Lieblingslieder in einer Oberfläche, die man mit dem Finger erkundet. Das ist kein Dashboard mit
+   KPIs und Filtern, das ist eine eigene kleine Welt für einen einzigen Datensatz. Ein Korpus dieser Grösse
+   begehbar zu machen, war früher ein Projekt für ein Team und ein halbes Jahr. Jetzt ist es ein paar Abende.
+
+Für mich gehört das in dieselbe Kategorie wie mein Text darüber, dass
+[2030 jeder sein eigenes User Interface hat](/blog/eigene-user-interface-2030/): Statt dass alle durch dieselbe
+Standardoberfläche schauen, baut man sich mit AI die Oberfläche, die zur eigenen Frage passt. Hier ist die Frage
+«Wo liegt meine Musik?», und die Antwort ist ein Ozean zum Durchtauchen.
 
 Ich würde mein Geld darauf wetten, dass die Every-Noise-Daten noch ein paar Jahre die beste Genre-Karte bleiben,
 die es gibt, obwohl sie seit 2023 niemand mehr pflegt. Und damit das klar ist: Die Karte, die Daten, die
 Genre-Taxonomie, die Idee, das ist alles Glenn McDonalds Arbeit. Ich habe eine andere Oberfläche drumherum
 gebaut. Wer das Original noch nie gesehen hat, sollte zuerst [dorthin](https://everynoise.com).
 
-Der Code liegt auf GitHub unter [plotti/ozean-der-musik](https://github.com/plotti/ozean-der-musik). Ich bin
-gespannt, wo eure Musik im Ozean liegt. Ich freue mich auf eure Kommentare und Anregungen!
+**[👉 Selbst abtauchen: ozean-der-musik.fly.dev](https://ozean-der-musik.fly.dev/)**
+
+Alles ist Open Source: Der ganze Code, der Scraper und die Aufbereitung der Daten liegen auf GitHub unter
+[plotti/ozean-der-musik](https://github.com/plotti/ozean-der-musik). Forkt es, legt eure eigene Sammlung drauf,
+baut eure eigene Variante. Ich bin gespannt, wo eure Musik im Ozean liegt, und freue mich auf eure Kommentare
+und Anregungen!
