@@ -21,14 +21,14 @@ import { team } from "../data/site";
     <div class="grid gap-x-8 gap-y-16 md:grid-cols-2 lg:grid-cols-3">
       {
         team.members.map((member) => (
-          <article class="group flex flex-col">
+          <article class="flex flex-col">
             <div class="mb-6 overflow-hidden rounded-[var(--radius-card)] bg-[var(--color-surface)]">
               <Image
                 src={member.photo}
                 alt={member.name}
                 width={600}
                 height={750}
-                class="aspect-[4/5] w-full object-cover opacity-80 grayscale transition-all duration-700 ease-out group-hover:scale-[1.02] group-hover:opacity-100 group-hover:grayscale-0"
+                class="aspect-[4/5] w-full object-cover opacity-80 grayscale"
               />
             </div>
             <h3

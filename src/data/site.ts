@@ -31,7 +31,7 @@ export const hero = {
 };
 
 export const philosophy = {
-  intro: "Anders als grosse Beratungen verkaufen wir keine Fahrplan-Werkzeuge und Workshop-Pakete. Als exklusives, einladungsbasiertes Netzwerk von Praktikern verkaufen wir Wissen aus echter Erfahrung – nicht aus Prospekten.",
+  intro: "Anders als grosse Beratungen verkaufen wir keine Fahrplan-Werkzeuge und Workshop-Pakete. Wir sind ein exklusives, einladungsbasiertes Netzwerk von Praktikern, und was wir weitergeben, haben wir selbst in Unternehmen gelernt.",
   statementPlain: "Wir bauen ",
   statementEmphasis: "wirklich nur das, was Sie brauchen",
   statementEnd: ". Weniger ist mehr. Ja zu AI, aber nur auf einem soliden Datenfundament.",
@@ -125,9 +125,9 @@ export const services = {
 export type AboutPoint = { title: string; desc: string };
 
 export const aboutDataPeople = {
-  kicker: "Was ist Data People?",
+  kicker: "Was ist Datapeople?",
   title: "Eine Gemeinschaft von Datenexperten",
-  intro: "Data People ist eine moderne Gilde, ein Kollektiv von Data Scientists, Data Engineers und Data Analysten. Alle Mitglieder arbeiten aktiv in Schweizer Unternehmen – von KMUs bis zu Grosskonzernen. Und eines verbindet uns: Die Passion für Daten und solides Craftmanship.",
+  intro: "Datapeople ist eine moderne Gilde, ein Kollektiv von Data Scientists, Data Engineers und Data Analysten. Alle Mitglieder arbeiten aktiv in Schweizer Unternehmen – von KMUs bis zu Grosskonzernen. Und eines verbindet uns: Die Passion für Daten und solides Craftmanship.",
   points: [
     {
       title: "Regelmässiger Austausch",
@@ -135,7 +135,7 @@ export const aboutDataPeople = {
     },
     {
       title: "Aus Leidenschaft",
-      desc: "Datapeople setzt auch Projekte um. Allerdings nicht als primäre Verdienstquelle. Alles, was wir bei Data People tun, geschieht aus Leidenschaft für Technologie. Das ist unser Unterschied zu Beratungen, die Profit vor Qualität stellen.",
+      desc: "Datapeople setzt auch Projekte um. Allerdings nicht als primäre Verdienstquelle. Alles, was wir bei Datapeople tun, geschieht aus Leidenschaft für Technologie. Das ist unser Unterschied zu Beratungen, die Profit vor Qualität stellen.",
     },
     {
       title: "Vertrauensprinzip",
@@ -155,7 +155,7 @@ export const aboutDataPeople = {
 export type AdvantagePoint = { title: string; desc: string };
 
 export const advantages = {
-  kicker: "Warum Data People?",
+  kicker: "Warum Datapeople?",
   title: "Wissen aus echter Anwendung",
   intro: "Unsere Empfehlungen basieren nicht auf Verkaufsprospekten, sondern auf täglicher Arbeit mit echten Datenproblemen. Als exklusives Netzwerk beraten wir wie keine Einzelperson oder Technologie es kann.",
   items: [
@@ -173,7 +173,7 @@ export const advantages = {
     },
     {
       title: "Leidenschaft als Treiber",
-      desc: "Alles, was wir bei Data People tun, geschieht aus Leidenschaft für Technologie und gute Lösungen. Der Profit ist nicht unser Hauptmotiv – die Qualität der Lösung schon. Das ist der Unterschied.",
+      desc: "Alles, was wir bei Datapeople tun, geschieht aus Leidenschaft für Technologie und gute Lösungen. Der Profit ist nicht unser Hauptmotiv – die Qualität der Lösung schon. Das ist der Unterschied.",
     },
   ] satisfies AdvantagePoint[],
 };
@@ -261,7 +261,7 @@ export const contact = {
 
 export const footerNav = {
   navigation: [
-    { label: "Über Data People", href: "/#about" },
+    { label: "Über Datapeople", href: "/#about" },
     { label: "So funktioniert's", href: "/#how-it-works" },
     { label: "Leistungen", href: "/#services" },
     { label: "Team", href: "/#team" },
