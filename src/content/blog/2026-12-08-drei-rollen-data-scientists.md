@@ -124,9 +124,4 @@ Keine der drei Rollen ist eine sichere Antwort. Der Evaluator hat vielleicht noc
 beiden hängen weniger an den Modellen und mehr an Menschen und am Geschäft. Ich glaube, die meisten von uns werden
 eine Mischung machen: prüfen, erklären und näher an den Umsatz rücken.
 
-Am meisten beschäftigt mich aus dem Gespräch aber etwas anderes. Wir werfen Führungskräften gerne vor, dass sie Geld
-auf ein Problem werfen und hoffen, dass es verschwindet. In unserem eigenen Umbruch machen wir es oft genauso: Wir
-kaufen den nächsten Kurs und hoffen, dass er die Arbeit für uns erledigt. Weiter kommt man aber nur, wenn man die
-Arbeit selbst macht.
-
 Wie seht ihr das? Welche der drei Rollen passt zu euch, oder fehlt eine vierte?
