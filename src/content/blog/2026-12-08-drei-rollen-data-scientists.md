@@ -110,9 +110,7 @@ verkauft. Und das Verbinden des Shops auf Serverseite mit der
 [Conversions API](https://developers.facebook.com/docs/marketing-api/conversions-api/) von Meta wurde gern für
 10'000 CHF aufwärts angeboten, einfach weil es mühselige Arbeit ist, die verschiedenen Systeme korrekt
 miteinander zu verbinden. [Meta selbst rechnet](https://www.facebook.com/business/help/433493041367251) für den
-Aufbau durch eine Agentur mit zwei bis vier Wochen. Die Maschine macht all das heute in einem Durchgang. Ich habe Ryan ein Beispiel gezeigt, für einen
-Schuhladen direkt in meiner Nachbarschaft, mit einem Budget so klein, dass keine Agentur tätig werden kann, schon
-allein wegen der Lohnkosten.
+Aufbau durch eine Agentur mit zwei bis vier Wochen.
 
 Die Leute zahlen für ein Ergebnis. Wenn ich 10'000 ausgebe und 20'000 zurückbekomme, ist mir egal, wie viele
 Stunden darin stecken. Der Aufwand, den eine Agentur dafür hat, ist dabei fast nebensächlich geworden. Genau er
