@@ -78,7 +78,7 @@ export const processSteps: ProcessStep[] = [
   {
     num: "03",
     title: "Befähigen & Bestärken",
-    desc: "Wir schulen Ihr Team und übergeben die Verantwortung. Wir ziehen uns zurück, sobald Sie sicher laufen – bleiben aber als Partner für Support und Scope-Erweiterungen an Ihrer Seite.",
+    desc: "Wir schulen Ihr Team und übergeben die Verantwortung. Sobald Sie sicher laufen, ziehen wir uns zurück und bleiben als Partner für Support und Scope-Erweiterungen erreichbar.",
   },
 ];
 
@@ -109,7 +109,7 @@ export const services = {
     },
     {
       title: "Recruiting & Kandidatenempfehlungen",
-      desc: "Wir kennen den Schweizer Datenmarkt und empfehlen geeignete Kandidaten für Ihr Datenteam. Ohne Headhunter-Vermittlungsgebühren – aus dem Netzwerk für das Netzwerk.",
+      desc: "Wir kennen den Schweizer Datenmarkt und empfehlen geeignete Kandidaten für Ihr Datenteam, ohne Vermittlungsgebühren eines Headhunters. Die Empfehlungen kommen aus dem Netzwerk für das Netzwerk.",
     },
     {
       title: "Stundenweise Konsultation",
@@ -127,11 +127,11 @@ export type AboutPoint = { title: string; desc: string };
 export const aboutDataPeople = {
   kicker: "Was ist Datapeople?",
   title: "Eine Gemeinschaft von Datenexperten",
-  intro: "Datapeople ist eine moderne Gilde, ein Kollektiv von Data Scientists, Data Engineers und Data Analysten. Alle Mitglieder arbeiten aktiv in Schweizer Unternehmen – von KMUs bis zu Grosskonzernen. Und eines verbindet uns: Die Passion für Daten und solides Craftmanship.",
+  intro: "Datapeople ist eine moderne Gilde, ein Kollektiv von Data Scientists, Data Engineers und Data Analysten. Alle Mitglieder arbeiten aktiv in Schweizer Unternehmen, von KMUs bis zu Grosskonzernen. Uns verbindet die Freude an Daten und an sauberem Handwerk.",
   points: [
     {
       title: "Regelmässiger Austausch",
-      desc: "Wir treffen uns regelmässig, tauschen Erfahrungen aus und diskutieren neue Entwicklungen. So behalten wir immer einen aktuellen, pragmatischen und tiefen Einblick in die Datenlandschaft – als Netzwerk, nicht als Einzelpersonen.",
+      desc: "Wir treffen uns regelmässig, tauschen Erfahrungen aus und diskutieren neue Entwicklungen. So behalten wir als Netzwerk einen aktuellen und pragmatischen Einblick in die Datenlandschaft.",
     },
     {
       title: "Aus Leidenschaft",
@@ -143,11 +143,11 @@ export const aboutDataPeople = {
     },
     {
       title: "Aktiv in der Praxis",
-      desc: "Unsere Mitglieder arbeiten täglich mit Daten in echten Unternehmen – in KMUs, Mittelschicht und Grosskonzernen. Wir kennen die Realität, nicht nur die Theorie. Wir kennen die Preise, Lizenzmodelle und Fallstricke aus echter Anwendung.",
+      desc: "Unsere Mitglieder arbeiten täglich mit Daten in echten Unternehmen, im KMU, im Mittelstand und im Grosskonzern. Preise, Lizenzmodelle und Fallstricke kennen wir aus der eigenen Anwendung.",
     },
     {
       title: "Pro Bono für NGOs",
-      desc: "Viele unserer Experten nutzen einen Teil ihrer Zeit für Projekte mit echtem Zweck – für NGOs und Non-Profit-Organisationen, die einen Bedarf an Datenanalyse haben. Wir geben unsere Expertise weiter, wenn es zählt.",
+      desc: "Viele unserer Experten setzen einen Teil ihrer Zeit für NGOs und Non-Profit-Organisationen ein, die Unterstützung bei der Datenanalyse brauchen.",
     },
   ] satisfies AboutPoint[],
 };
@@ -157,23 +157,23 @@ export type AdvantagePoint = { title: string; desc: string };
 export const advantages = {
   kicker: "Warum Datapeople?",
   title: "Wissen aus echter Anwendung",
-  intro: "Unsere Empfehlungen basieren nicht auf Verkaufsprospekten, sondern auf täglicher Arbeit mit echten Datenproblemen. Als exklusives Netzwerk beraten wir wie keine Einzelperson oder Technologie es kann.",
+  intro: "Unsere Empfehlungen kommen aus der täglichen Arbeit mit echten Datenproblemen. Als Netzwerk greifen wir dabei auf die Erfahrung aller Mitglieder zurück.",
   items: [
     {
       title: "Netzwerk statt Einzelkämpfer",
-      desc: "Wir kennen die meisten Lösungen nicht nur aus Hochglanz-Prospekten, sondern aus der tatsächlichen Anwendung. Als Kollektiv können wir beraten wie keine einzelne Person – wir haben das Wissen vieler.",
+      desc: "Die meisten Lösungen haben wir selbst in Unternehmen eingesetzt und kennen ihre Stärken und Schwächen aus der Praxis. Als Kollektiv bringen wir das Wissen vieler Leute mit, und das kann eine einzelne Person nicht.",
     },
     {
       title: "Echte Preise, echte Modelle",
-      desc: "Wir kennen die Preise, Lizenzmodelle und versteckten Kosten aus erster Hand. Kein Verkaufsblatt kann Ihnen das sagen – nur wer es tatsächlich gekauft und implementiert hat.",
+      desc: "Wir kennen die Preise, Lizenzmodelle und versteckten Kosten aus erster Hand, weil wir die Produkte selbst gekauft und eingeführt haben.",
     },
     {
       title: "Vendor-unabhängige Beratung",
-      desc: "Wir können als vendor-unabhängige Agentur beraten. Wir sind nicht an einen bestimmten Hersteller oder Technologie-Stack gebunden – wir empfehlen, was funktioniert, nicht was gut verkäuft.",
+      desc: "Wir beraten unabhängig von Herstellern und sind an keinen bestimmten Technologie-Stack gebunden. Wir empfehlen, was in Ihrem Fall funktioniert.",
     },
     {
       title: "Leidenschaft als Treiber",
-      desc: "Alles, was wir bei Datapeople tun, geschieht aus Leidenschaft für Technologie und gute Lösungen. Der Profit ist nicht unser Hauptmotiv – die Qualität der Lösung schon. Das ist der Unterschied.",
+      desc: "Alles, was wir bei Datapeople tun, geschieht aus Freude an Technologie und guten Lösungen. Wichtiger als der Profit ist uns die Qualität der Lösung.",
     },
   ] satisfies AdvantagePoint[],
 };
@@ -222,7 +222,7 @@ export const team: { title: string; intro: string; members: TeamMember[] } = {
     {
       name: "Siri Fischer",
       role: "Medienforschung & Werbemarkt",
-      desc: "Leitet seit 2017 die IGEM und ist Expertin für Mediennutzungsforschung sowie den Schweizer Medien- und Werbemarkt – mit Fokus auf die Auswirkungen von Digitalisierung und KI.",
+      desc: "Leitet seit 2017 die IGEM und ist Expertin für Mediennutzungsforschung sowie den Schweizer Medien- und Werbemarkt, mit Fokus auf die Auswirkungen von Digitalisierung und KI.",
       photo: siriFischer,
     },
   ],
@@ -238,7 +238,7 @@ export type Logo = { name: string; src: ImageMetadata | string };
 
 export const logos: { title: string; lead: string; items: Logo[] } = {
   title: "Wo wir schon tätig waren",
-  lead: "Hier ein paar der Unternehmen, in denen wir viele Jahre Erfahrung mit unterschiedlichen Datenlandschaften, Prozessen und Personen gesammelt haben. Jedes tickt anders – aber viele Herausforderungen und Lösungen sind tatsächlich ähnlich.",
+  lead: "Hier ein paar der Unternehmen, in denen wir viele Jahre Erfahrung mit unterschiedlichen Datenlandschaften, Prozessen und Personen gesammelt haben. Jedes tickt anders, und doch sind viele Herausforderungen und Lösungen ähnlich.",
   items: [
     { name: "3+", src: logo3Plus },
     { name: "Omnicom Media Group", src: logoOmnicom },
