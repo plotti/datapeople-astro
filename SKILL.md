@@ -57,6 +57,11 @@ cover: "../../assets/blog/image.png"
 ---
 ```
 
+`category` must be exactly one of these eight (they are the filter tabs on /blog):
+`Agenten`, `KI-Werkzeuge`, `Dashboards & Reporting`, `Datenstorys`, `Machine Learning`, `Data Engineering`, `Datenstrategie`, `Marketing`.
+Never invent a new category. `series` is optional and only for multi-part series.
+Standalone .astro posts get their category in `manualPosts` in `src/pages/blog/index.astro`.
+
 Content format for syndicated posts:
 ```markdown
 **Stand:** Month Year · **Autor:** Author Name · **Lesedauer:** ca. N Minuten
