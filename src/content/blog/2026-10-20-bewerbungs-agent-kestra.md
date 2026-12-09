@@ -3,7 +3,7 @@ title: "Braucht es einen Orchestrierer? Der Bewerbungs-Agent mit Kestra"
 description: "Derselbe Bewerbungs-Agent mit Kestra: der ganze Ablauf deklarativ in YAML, jeder Schritt in einem eigenen Container. Was das bringt, was es kostet (47 Sekunden für eine SQL-Zeile) und wann sich Kestra lohnt."
 pubDate: 2026-10-20
 readTime: 8
-category: "AI Integration"
+category: "Agenten"
 tags: ["Kestra", "YAML", "Orchestrierung", "Agenten", "Automatisierung", "Open Source"]
 cover: "../../assets/blog/serie-cover-bewerbungs-agent-kestra.png"
 thumb: "../../assets/blog/serie-karte-bewerbungs-agent-kestra.png"

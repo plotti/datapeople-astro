@@ -3,7 +3,7 @@ title: "Prüfen, erklären, verkaufen: Drei Rollen für Data Scientists, wenn Cl
 description: "Wer früher eine Zahl wollte, wartete zwei Wochen auf das Datenteam. Heute fragt er Claude. Was bleibt dann für Data Scientists? Ein Gespräch mit einem Data Engineer aus Minnesota über drei mögliche Rollen: den Evaluator, den Übersetzer und den Unternehmer, und darüber, wie lange jede davon trägt."
 pubDate: 2026-12-08
 readTime: 7
-category: "KI & Strategie"
+category: "Marketing"
 tags: ["Data Science", "Karriere", "AI", "Evals", "Data Literacy", "Marketing", "Datapeople"]
 cover: "../../assets/blog/drei-rollen-cover.png"
 draft: false

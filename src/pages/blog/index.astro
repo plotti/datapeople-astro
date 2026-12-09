@@ -22,7 +22,7 @@ const manualPosts = [
       description: "Eine Scroll-Story aus den öffentlichen Medienmitteilungen des IGEM-Digimonitors 2014–2026: Die Jungen verlassen Facebook, Streaming löst das Programm ab, und KI verdoppelt sich in zwei Jahren von 40 auf 80 Prozent. Jede Zahl mit Quelle.",
       pubDate: new Date("2026-11-12"),
       readTime: 9 as number | null,
-      category: "Agenten-Dashboards",
+      category: "Datenstorys",
       tags: ["IGEM", "Digimonitor", "Mediennutzung", "Scrollytelling", "KI"],
       series: null as string | null,
       cover: digitaleSchweizCover,
@@ -36,7 +36,7 @@ const manualPosts = [
       description: "Claude kann jetzt Dashboards, und Tableau und Co. bekommen es schwer. Als Beispiel die Mediapulse-TV-Daten 2025, in weniger als einer Stunde zur Scroll-Story gemacht: 40 Jahre Sehdauer, der Fernsehtag in Viertelstunden, wer schaut und welche Sender den Bildschirm teilen. 15- bis 29-Jährige schauen 62 Prozent weniger als 2019, Personen ab 60 bleiben dabei.",
       pubDate: new Date("2026-11-11"),
       readTime: 10 as number | null,
-      category: "Agenten-Dashboards",
+      category: "Dashboards & Reporting",
       tags: ["Mediapulse", "TV-Nutzung", "Scrollytelling", "Datenvisualisierung", "3D"],
       series: null as string | null,
       cover: tvSchweizCover,
@@ -50,7 +50,7 @@ const manualPosts = [
       description: "Rund 100 Tools zum Entwickeln mit KI-Agenten, sortiert in 14 Kategorien entlang des Stacks. Jede Kategorie gerankt nach Hacker-News- und Reddit-Diskussionen, ergänzt durch GitHub-Sternzahlen – mit Kosten, Lizenz und einem Link zu jedem Tool.",
       pubDate: new Date("2026-09-30"),
       readTime: null as number | null,
-      category: "KI Tools",
+      category: "Agenten",
       tags: ["AI Agents", "Claude Code", "Tooling", "Hacker News"],
       series: null as string | null,
       cover: landscapeCover,
@@ -62,10 +62,34 @@ const posts = [...manualPosts, ...collectionPosts].sort(
   (a, b) => b.data.pubDate.getTime() - a.data.pubDate.getTime()
 );
 
+const slugify = (name: string) => name.toLowerCase().replace(/&/g, "und").replace(/[^a-z0-9]+/g, "-");
+
+// Feste Reihenfolge der Kategorien; jeder Post hat genau eine davon
+const kategorieReihenfolge = [
+  "Agenten",
+  "KI-Werkzeuge",
+  "Dashboards & Reporting",
+  "Datenstorys",
+  "Machine Learning",
+  "Data Engineering",
+  "Datenstrategie",
+  "Marketing",
+];
+const kategorien = [...new Set(posts.map((p) => p.data.category))]
+  .sort((a, b) => {
+    const ia = kategorieReihenfolge.indexOf(a), ib = kategorieReihenfolge.indexOf(b);
+    return (ia < 0 ? 99 : ia) - (ib < 0 ? 99 : ib);
+  })
+  .map((name) => ({
+    name,
+    slug: "kategorie-" + slugify(name),
+    count: posts.filter((p) => p.data.category === name).length,
+  }));
+
 const serien = [...new Set(posts.map((p) => p.data.series).filter(Boolean))]
   .map((name) => ({
     name: name as string,
-    slug: (name as string).toLowerCase().replace(/[^a-z0-9]+/g, "-"),
+    slug: "serie-" + slugify(name as string),
     count: posts.filter((p) => p.data.series === name).length,
     latest: Math.max(
       ...posts.filter((p) => p.data.series === name).map((p) => p.data.pubDate.getTime())
@@ -111,11 +135,11 @@ const dateFormat = new Intl.DateTimeFormat("de-CH", {
     <!-- Post list -->
     <section class="px-6 pb-32">
       {
-        serien.length > 0 && (
+        (
           <div
             class="mx-auto mb-2 flex max-w-5xl flex-wrap items-center gap-x-3 gap-y-3"
             role="tablist"
-            aria-label="Nach Serie filtern"
+            aria-label="Nach Kategorie oder Serie filtern"
           >
             <button
               type="button"
@@ -126,6 +150,28 @@ const dateFormat = new Intl.DateTimeFormat("de-CH", {
             >
               Alle&nbsp;<span class="tabular-nums">({posts.length})</span>
             </button>
+            {kategorien.map((k) => (
+              <button
+                type="button"
+                data-series-tab
+                data-series-slug={k.slug}
+                aria-pressed="false"
+                class="serie-tab"
+              >
+                {k.name}&nbsp;<span class="tabular-nums">({k.count})</span>
+              </button>
+            ))}
+          </div>
+        )
+      }
+      {
+        serien.length > 0 && (
+          <div
+            class="mx-auto mb-2 flex max-w-5xl flex-wrap items-center gap-x-3 gap-y-3"
+            role="tablist"
+            aria-label="Nach Serie filtern"
+          >
+            <span class="serie-label">Serien</span>
             {serien.map((s) => (
               <button
                 type="button"
@@ -144,7 +190,10 @@ const dateFormat = new Intl.DateTimeFormat("de-CH", {
         {
           posts.map((post, i) => (
             <li
-              data-series-item={post.data.series ? post.data.series.toLowerCase().replace(/[^a-z0-9]+/g, "-") : ""}
+              data-series-item={[
+                "kategorie-" + slugify(post.data.category),
+                post.data.series ? "serie-" + slugify(post.data.series) : "",
+              ].join(" ").trim()}
               class="group relative flex flex-col gap-8 border-t border-[var(--color-rule)] py-12 md:flex-row md:items-start md:gap-16 md:py-16"
             >
               <a
@@ -229,6 +278,13 @@ const dateFormat = new Intl.DateTimeFormat("de-CH", {
     border-bottom: 2px solid transparent;
     transition: color 0.3s ease, border-color 0.3s ease;
   }
+  .serie-label {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.14em;
+    color: var(--color-ink-muted);
+    opacity: 0.7;
+  }
   .serie-tab:hover {
     color: var(--color-ink);
   }
@@ -246,7 +302,7 @@ const dateFormat = new Intl.DateTimeFormat("de-CH", {
         t.setAttribute("aria-pressed", String(t === tab));
       });
       document.querySelectorAll("[data-series-item]").forEach((li) => {
-        li.hidden = slug !== "alle" && li.getAttribute("data-series-item") !== slug;
+        li.hidden = slug !== "alle" && !li.getAttribute("data-series-item").split(" ").includes(slug);
       });
       window.umami?.track("blog_series_tab_selected", { series_slug: slug });
     });

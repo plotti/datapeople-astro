@@ -3,7 +3,7 @@ title: "Why I updated my PFAS map"
 description: "Why the 2023 PFAS map was rebuilt as PFAS Atlas: a much larger dataset, a full-screen map and profiles for each place."
 pubDate: 2026-11-02
 readTime: 4
-category: "Datenstory"
+category: "Datenstorys"
 tags: ["PFAS", "Umwelt", "Karte", "Data Visualization"]
 cover: "../../assets/blog/tm-pfas-atlas-revisiting-forever-pollution-cover.png"
 ---

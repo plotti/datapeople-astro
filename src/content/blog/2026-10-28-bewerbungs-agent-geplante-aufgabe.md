@@ -3,7 +3,7 @@ title: "Braucht es überhaupt noch einen Workflow? Der Bewerbungs-Agent als gepl
 description: "Derselbe Bewerbungs-Agent ohne festen Ablauf: eine geplante Aufgabe in der Claude-App, die jeden Morgen Newsletter liest, Stellen bewertet und Anschreiben in Google Docs schreibt. Was ein Prompt und ein Bewerbungskontext ersetzen, und wo die Grenzen liegen."
 pubDate: 2026-10-28T08:00:00+01:00
 readTime: 14
-category: "AI Integration"
+category: "Agenten"
 tags: ["Claude", "Geplante Aufgaben", "Agenten", "Automatisierung", "Google Drive", "Gmail"]
 cover: "../../assets/blog/serie-cover-bewerbungs-agent-geplante-aufgabe.png"
 thumb: "../../assets/blog/serie-karte-bewerbungs-agent-geplante-aufgabe.png"

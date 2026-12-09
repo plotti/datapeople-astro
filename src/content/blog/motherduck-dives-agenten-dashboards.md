@@ -3,7 +3,7 @@ title: "Agenten-Dashboards mit MotherDuck Dives: React + SQL statt BI-GUI"
 description: "Mein Evidence-Setup hat eine ehrliche Schwäche: Die Zahlen sind so alt wie der letzte Build. MotherDuck Dives drehen das Prinzip um – die Queries laufen beim Öffnen live gegen die Datenbank, die Facettierung danach im Browser. Dieser Beitrag erklärt den Unterschied zwischen Build-Zeit und Lauf-Zeit, rechnet die Kosten durch und zeigt einen live deployten Eigenbau-Dive mit echtem MotherDuck-Backend – 300 Zeilen React + SQL, kein BI-Tool."
 pubDate: 2026-09-24
 readTime: 16
-category: "AI Integration"
+category: "Dashboards & Reporting"
 tags: ["MotherDuck", "DuckDB", "Dashboards", "LLM", "Embedded Analytics"]
 cover: "../../assets/blog/motherduck-dives-cover.png"
 series: "Agenten-Dashboards"

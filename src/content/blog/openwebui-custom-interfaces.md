@@ -3,7 +3,7 @@ title: "Jenseits von ChatGPT: Die Wahl der richtigen selbstgehosteten LLM-Schnit
 description: "Die Ära der Grossen Sprachmodelle ist in vollem Gange. Der Ruf nach mehr Kontrolle, Datenschutz und Anpassungsfähigkeit hat einen boomenden Markt für selbstgehostete Web-Oberflächen geschaffen."
 pubDate: 2026-01-05
 readTime: 10
-category: "AI Integration"
+category: "KI-Werkzeuge"
 tags: ["OpenWebUI","AI","Interface","LLM"]
 cover: "../../assets/blog/openwebui-custom-interfaces.jpg"
 ---

@@ -3,7 +3,7 @@ title: "Every Noise at Once als Tauchfahrt: 6291 Genres zum Durchtippen, die eig
 description: "Die Genre-Karte von Every Noise at Once ist seit 2023 eingefroren, aber immer noch die beste, die es gibt. Ich habe sie als Tauchfahrt für ein Tablet nachgebaut, 6291 Unterseiten gescrapt, meine 1913 Deezer-Herzen darauf verortet und dabei zweimal den falschen ersten Ansatz gewählt. Mit Import für eigene Sammlungen aus Deezer und Spotify."
 pubDate: 2026-11-29
 readTime: 8
-category: "Data Engineering"
+category: "Datenstorys"
 tags: ["Every Noise at Once", "Musik", "Visualisierung", "Scraping", "Deezer", "Spotify", "Touch", "Canvas"]
 cover: "../../assets/blog/ozean-der-musik-cover.png"
 hideCover: true

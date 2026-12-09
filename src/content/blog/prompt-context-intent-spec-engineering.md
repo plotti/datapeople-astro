@@ -3,7 +3,7 @@ title: "KI schreibt bessere Prompts als du"
 description: "Prompt Engineering ist eine wichtige Grundlage. Aber Tools wie Googles Vertex AI Prompt Optimizer zeigen: Wenn man LLMs anweist, Prompts zu optimieren, schlagen sie menschliche Formulierungen in fast 90% der Fälle. Sogar ohne spezialisierte Tools schreiben die neuen LLM-Versionen bessere Prompts."
 pubDate: 2026-03-17
 readTime: 6
-category: "KI & Strategie"
+category: "Datenstrategie"
 tags: ["KI","Prompt Engineering","Context Engineering","AI-Strategie"]
 cover: "../../assets/blog/architekt.webp"
 ---

@@ -3,7 +3,7 @@ title: "Was bringt echter Code? Der Bewerbungs-Agent mit Windmill"
 description: "Derselbe Bewerbungs-Agent, diesmal als normaler Python-Code in Windmill: Skripte in Git, Wiederholungen, Early Stop und eine Freigabeseite, die tagelang wartet. Was Windmill mir abnimmt und wo es weh tat."
 pubDate: 2026-10-13
 readTime: 8
-category: "AI Integration"
+category: "Agenten"
 tags: ["Windmill", "Python", "Agenten", "Automatisierung", "Open Source"]
 cover: "../../assets/blog/serie-cover-bewerbungs-agent-windmill.png"
 thumb: "../../assets/blog/serie-karte-bewerbungs-agent-windmill.png"

@@ -3,7 +3,7 @@ title: "The two skills needed to run an analysis with AI"
 description: "Business people now run their own analyses with AI. Data literacy and AI fluency make that safe, and three signs show when to bring in a data analyst."
 pubDate: 2026-11-14
 readTime: 5
-category: "Data Strategy"
+category: "Datenstrategie"
 tags: ["Data Literacy", "AI Fluency", "AI", "Data Culture"]
 cover: "../../assets/blog/tm-two-skills-for-ai-analysis-cover.png"
 ---

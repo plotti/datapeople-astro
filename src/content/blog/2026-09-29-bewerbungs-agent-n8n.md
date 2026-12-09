@@ -3,7 +3,7 @@ title: "Wie weit kommt man mit Klicken? Ein Bewerbungs-Agent mit n8n"
 description: "Jeden Morgen jobs.ch- und x28-Newsletter lesen, jede Stelle gegen den Lebenslauf bewerten und nur ab 7/10 ein Anschreiben entwerfen: wie ich das mit n8n, DeepSeek, Opus, Firecrawl und ntfy gebaut habe, wo es weh tat und was es pro Monat kostet."
 pubDate: 2026-09-29
 readTime: 16
-category: "AI Integration"
+category: "Agenten"
 tags: ["n8n", "Agenten", "Automatisierung", "OpenRouter", "Firecrawl", "ntfy", "Hetzner"]
 cover: "../../assets/blog/serie-cover-bewerbungs-agent-n8n.png"
 thumb: "../../assets/blog/serie-karte-bewerbungs-agent-n8n.png"

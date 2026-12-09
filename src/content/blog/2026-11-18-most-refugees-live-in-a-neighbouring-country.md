@@ -3,7 +3,7 @@ title: "Most refugees live in a neighbouring country"
 description: "At the end of 2025, 65% of refugees lived in a country neighbouring their own. Why that count stays apart from Europe's asylum applications."
 pubDate: 2026-11-18
 readTime: 6
-category: "Datenstory"
+category: "Datenstorys"
 tags: ["Migration", "UNHCR", "Data Visualization"]
 cover: "../../assets/blog/tm-most-refugees-live-in-a-neighbouring-country-cover.png"
 ---

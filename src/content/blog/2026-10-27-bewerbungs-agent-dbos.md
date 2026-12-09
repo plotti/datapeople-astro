@@ -3,7 +3,7 @@ title: "Braucht es überhaupt eine Plattform? Der Bewerbungs-Agent mit DBOS"
 description: "Derselbe Bewerbungs-Agent als ein Python-Prozess mit DBOS: dauerhafte Workflows in einer SQLite-Datei, Doppelprüfung über Workflow-IDs, eine selbst gebaute Prüfseite und ein Absturztest mit kill -9."
 pubDate: 2026-10-27
 readTime: 7
-category: "AI Integration"
+category: "Agenten"
 tags: ["DBOS", "Python", "Durable Execution", "Agenten", "Automatisierung", "Open Source"]
 cover: "../../assets/blog/serie-cover-bewerbungs-agent-dbos.png"
 thumb: "../../assets/blog/serie-karte-bewerbungs-agent-dbos.png"

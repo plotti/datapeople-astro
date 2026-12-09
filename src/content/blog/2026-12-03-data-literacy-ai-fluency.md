@@ -3,7 +3,7 @@ title: "The Two Literacies Business Now Runs On: Data Literacy and AI Fluency"
 description: "AI lets business people run analyses faster than they learn to check them. What data literacy and AI fluency are, who needs how much, and how to build them."
 pubDate: 2026-12-03
 readTime: 25
-category: "Data Strategy"
+category: "Datenstrategie"
 tags: ["Data Literacy", "AI Fluency", "AI", "Data Culture", "Weiterbildung"]
 cover: "../../assets/blog/tm-data-literacy-ai-fluency-cover.png"
 ---

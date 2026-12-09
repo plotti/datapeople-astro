@@ -3,7 +3,7 @@ title: "Poverty, turnout and the far right in the 2024 European election"
 description: "Do poorer regions vote less, and more for the far right? The 2024 European election in 244 EU regions, by poverty risk and by household income."
 pubDate: 2026-11-23
 readTime: 6
-category: "Datenstory"
+category: "Datenstorys"
 tags: ["Europa", "Wahlen", "Armut", "Data Visualization"]
 cover: "../../assets/blog/tm-poverty-turnout-and-the-far-right-in-the-2024-european-election-cover.png"
 ---

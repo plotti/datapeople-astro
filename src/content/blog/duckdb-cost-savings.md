@@ -3,7 +3,7 @@ title: "Kostenlos & Blitzschnell: Kann DuckDB die Cloud-Giganten BigQuery & Snow
 description: "DuckDB revolutioniert Small Data Analytics mit kostengünstigen, lokalen Lösungen. Wir zeigen, wie Sie tausende von Franken gegenüber Cloud-Giganten sparen können."
 pubDate: 2026-03-15
 readTime: 5
-category: "Cost Optimization"
+category: "Data Engineering"
 tags: ["DuckDB","Cost Savings","Small Data","Alternative"]
 cover: "../../assets/blog/duckdb-cost-savings.jpg"
 ---

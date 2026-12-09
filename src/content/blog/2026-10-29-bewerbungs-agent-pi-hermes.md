@@ -3,7 +3,7 @@ title: "Der Schwarm zieht nach Hause: Pi und Hermes mit ihren Bordmitteln"
 description: "Der Bewerbungs-Schwarm auf dem eigenen Mac: Hermes und Pi mit ihren eingebauten Subagenten, Skills und Sandboxen — und die Gegenprobe mit nur einem Agenten. Spoiler: Der Schwarm bringt hier nichts."
 pubDate: 2026-10-29T14:00:00+01:00
 readTime: 15
-category: "AI Integration"
+category: "Agenten"
 tags: ["Hermes", "Pi", "Multi-Agent", "Open Source", "DeepSeek", "Agenten", "Kosten", "Sicherheit"]
 cover: "../../assets/blog/serie-cover-bewerbungs-agent-pi-hermes.png"
 thumb: "../../assets/blog/serie-karte-bewerbungs-agent-pi-hermes.png"

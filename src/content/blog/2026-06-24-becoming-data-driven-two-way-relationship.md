@@ -3,7 +3,7 @@ title: "Becoming Data-Driven Is a Relationship, Not a Hand-Off. Especially With 
 description: "The long-form argument behind the two-part series. A routine “pull the FTS numbers” request is the smallest possible version of the entire business–data relationship: why firms buy the tools and still don't feel data-driven, why the human side goes unfunded, how AI raises the stakes without changing the structure, and the two-way bargain that fixes it – with full sources."
 pubDate: 2026-06-24
 readTime: 26
-category: "Data Strategy"
+category: "Datenstrategie"
 tags: ["Data Literacy", "Data Culture", "Data Strategy", "Leadership", "AI"]
 cover: "../../assets/blog/data-driven-01-light.png"
 ---

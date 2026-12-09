@@ -3,7 +3,7 @@ title: "Wo die Tokens verschwinden: LLMs beim Web-Scraping optimieren, gemessen 
 description: "17'776 Schweizer Freizeitorte automatisch prüfen lassen: ob man sie besuchen kann, mit Beleg, Bild und Kurztext. Der erste Lauf kostete rund 95'000 Tokens pro Ort. Dieser Post zeigt, wo das Geld hinfiel: beim Browsen, bei den Urteilen, bei den Bildern. Und was am Ende übrig blieb: rund ein Viertel."
 pubDate: 2026-11-19
 readTime: 17
-category: "Machine Learning"
+category: "KI-Werkzeuge"
 tags: ["Scraping", "LLM", "Tokens", "Kostenoptimierung", "Crawl4AI", "Firecrawl", "Claude Code", "Laya"]
 cover: "../../assets/blog/token-scraping-cover.png"
 draft: false

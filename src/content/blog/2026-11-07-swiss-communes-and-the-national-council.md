@@ -3,7 +3,7 @@ title: "How often the Swiss vote against the National Council"
 description: "How often do Swiss voters decide against the National Council? Every federal vote since 1875 compared, by decade and commune by commune."
 pubDate: 2026-11-07
 readTime: 6
-category: "Datenstory"
+category: "Datenstorys"
 tags: ["Schweiz", "Abstimmungen", "Nationalrat", "Data Visualization"]
 cover: "../../assets/blog/tm-swiss-communes-and-the-national-council-cover.png"
 ---

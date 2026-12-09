@@ -3,7 +3,7 @@ title: "Effiziente KI-Implementierung: Welches der 8 führenden Agenten-Framewor
 description: "Wir erleben gerade den grössten technologischen Goldrausch seit der Erfindung des Internets, doch das Gold ist diesmal unsichtbare Intelligenz. Diese Übersicht ist Ihre Schatzkarte zu den neun mächtigsten Schaufeln."
 pubDate: 2026-02-10
 readTime: 10
-category: "KI Tools"
+category: "Agenten"
 tags: ["N8N","Agenten","Orchestration","AI Integration"]
 cover: "../../assets/blog/ki-agenten-vergleich.jpg"
 ---

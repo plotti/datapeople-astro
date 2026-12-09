@@ -3,7 +3,7 @@ title: "Wir haben bexio nachgebaut: Buchhaltung als Text, bedient mit Claude"
 description: "Im letzten Beitrag habe ich gefragt, ob man eine Buchhaltungssoftware wie bexio einfach nachbauen kann. Vier Tage später gibt es buechli: Offerten, die mit einem Satz zur QR-Rechnung werden, Bankimport, Belege per Handy und Jahresabschluss, alles als Text in git und ohne eigene Oberfläche. Ein ehrlicher Vergleich, was gleichwertig ist und was fehlt."
 pubDate: 2026-12-05
 readTime: 10
-category: "KI Tools"
+category: "KI-Werkzeuge"
 tags: ["Claude", "Buchhaltung", "KMU", "Beancount", "Open Source"]
 cover: "../../assets/blog/buechli-cover.png"
 ---

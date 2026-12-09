@@ -3,7 +3,7 @@ title: "Der MMM-Wahrheitstest: Ich habe die Wahrheit erfunden, um ein Marketing 
 description: "Findet ein Marketing Mix Modell die Wirkung jedes Werbekanals, wenn man die Wahrheit kennt? Ich habe Daten nach einer bekannten Formel erzeugt und 40 Mal pro Budgetplan nachgerechnet. Mit gleichbleibenden Budgets liegt das Modell im Schnitt 543 % daneben, bei einem R² von 0.86. Mit einer einzigen Pause von vier Wochen pro Kanal und Jahr sind es 45 %. Mit Code, Live-Seite und einem Kapitel für kleine Budgets."
 pubDate: 2026-12-05
 readTime: 9
-category: "Machine Learning"
+category: "Marketing"
 tags: ["Marketing Mix Modeling", "MMM", "Simulation", "Attribution", "Media", "Experimente", "Python", "Open Source"]
 cover: "../../assets/blog/mmm-wahrheitstest-cover.png"
 hideCover: true

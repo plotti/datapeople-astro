@@ -3,7 +3,7 @@ title: "Der Schwarm zum Selberbauen: CrewAI Flows mit offenen Modellen"
 description: "Derselbe Bewerbungs-Schwarm mit CrewAI und offenen Modellen: mit eigenem Lead, als Flow mit Python als Gerüst und als Crew mit CrewAIs eingebautem Manager. Warum der Lead die wichtigste Design-Entscheidung ist, was es kostet und wie es im Vergleich zu Claude, Gemini und OpenAI abschneidet."
 pubDate: 2026-10-29T11:00:00+01:00
 readTime: 28
-category: "AI Integration"
+category: "Agenten"
 tags: ["CrewAI", "Flows", "Open Source", "DeepSeek", "Qwen", "Multi-Agent", "Agenten", "Kosten"]
 cover: "../../assets/blog/serie-cover-bewerbungs-agent-crewai.png"
 thumb: "../../assets/blog/serie-karte-bewerbungs-agent-crewai.png"

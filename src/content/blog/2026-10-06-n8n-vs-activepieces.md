@@ -3,7 +3,7 @@ title: "Klicken, aber womit? n8n gegen Activepieces, das echte Open Source"
 description: "Denselben Bewerbungs-Agenten habe ich mit n8n und mit Activepieces gebaut. Was gleich bleibt, was anders ist und sechs Lessons learned: von Google mit einem Klick über eine Docker-Falle bis zu schwankenden Scores."
 pubDate: 2026-10-06
 readTime: 7
-category: "AI Integration"
+category: "Agenten"
 tags: ["n8n", "Activepieces", "Agenten", "Automatisierung", "Open Source", "Vergleich"]
 cover: "../../assets/blog/serie-cover-n8n-vs-activepieces.png"
 thumb: "../../assets/blog/serie-karte-n8n-vs-activepieces.png"

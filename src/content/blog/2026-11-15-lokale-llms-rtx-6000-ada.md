@@ -3,7 +3,7 @@ title: "Lokale LLMs auf einer RTX 6000 Ada: zehn Modelle, Claude Code und 50 SWE
 description: "Durch Glück steht bei mir eine RTX 6000 Ada mit 48 GB. Was läuft darauf wirklich gut genug zum Coden? Ich habe zehn lokale Modelle mit Claude Code als Harness auf 50 Aufgaben aus SWE-bench Lite gemessen, mit Qwen3.8-Flash-Next, Ornith, Nemotron und Gemma 4, und zum Vergleich Claude Opus 5.5 aus der Cloud. Dazu die nüchternen Erkenntnisse zu Tempo, Kontextfenstern, Lärm, Strom und der Idee, den Rechner als Server in den Keller zu stellen."
 pubDate: 2026-11-15T09:00:00+01:00
 readTime: 14
-category: "KI Tools"
+category: "KI-Werkzeuge"
 tags: ["Lokale LLMs","Claude Code","SWE-bench","Strata","llama.cpp","Qwen"]
 cover: "../../assets/blog/lokale-llm-cover.png"
 ---

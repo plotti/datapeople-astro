@@ -3,7 +3,7 @@ title: "The unreasonable effectiveness of Agentic Dashboards"
 description: "Klassische BI-Tools sind teuer, klicklastig und schwer zu pflegen. Dieser Beitrag zeigt am Beispiel der PulsCheck AG, wie Sie mit Evidence, DuckDB und Claude drei produktive Dashboards als Code bauen – inklusive Context Stack, Stolperfallen, Kostenrechnung und Live-Dashboard."
 pubDate: 2026-09-22
 readTime: 28
-category: "AI Integration"
+category: "Dashboards & Reporting"
 tags: ["Agentic BI", "Evidence", "Dashboards", "LLM"]
 cover: "../../assets/blog/agentic-dashboards-hero.png"
 series: "Agenten-Dashboards"

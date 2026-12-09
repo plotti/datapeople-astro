@@ -3,7 +3,7 @@ title: "Claude Pro reicht nicht: was ich zahle und was dieselbe Arbeit woanders 
 description: "Claude Pro läuft mitten in der Session ins Limit, Max kostet 100 oder 200 Dollar im Monat. Was ich heute zahle, warum das Kontingent nicht reicht, was ein zusätzliches Flat-Rate-Abo bringt und was dasselbe Arbeitsvolumen per Token kostet. Mit einer Bewertung der Tarife nach Kontingentierung, Tokenpreis und Community-Erfahrung, einer Empfehlung für 20 bis 40 Dollar Zusatzbudget und der Frage, warum eine Million Token bei zwei Modellen nicht dieselbe Arbeit ist, belegt mit einem kontrollierten Benchmark."
 pubDate: 2026-11-09T09:00:00+01:00
 readTime: 30
-category: "KI Tools"
+category: "KI-Werkzeuge"
 tags: ["Claude Code","Z.ai","OpenRouter","DeepSeek","Kostenoptimierung"]
 cover: "../../assets/blog/claude-pro-optionen.svg"
 ---

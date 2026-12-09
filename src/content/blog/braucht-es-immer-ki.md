@@ -3,7 +3,7 @@ title: "Braucht es immer KI?"
 description: "Im folgenden möchte ich eine fundamentale Unterscheidung einführen. Sie soll bei der Entscheidung und vor allem bei der Bewertung der Konsequenzen des AI-Einsatzes helfen."
 pubDate: 2026-02-22
 readTime: 5
-category: "KI & Strategie"
+category: "Datenstrategie"
 tags: ["KI","Strategie","Determinismus","AI-Einsatz"]
 cover: "../../assets/blog/ki-entscheidung.webp"
 ---

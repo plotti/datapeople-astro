@@ -3,7 +3,7 @@ title: "Derselbe Schwarm, drei Plattformen: Claude, Gemini und OpenAI im Verglei
 description: "Der Bewerbungs-Schwarm aus Claude Managed Agents, nachgebaut mit Gemini Managed Agents und der OpenAI Agents API: was geht, was fehlt, was es kostet und wie lange es dauert."
 pubDate: 2026-10-29T08:00:00+01:00
 readTime: 12
-category: "AI Integration"
+category: "Agenten"
 tags: ["Claude", "Gemini", "OpenAI", "Managed Agents", "Multi-Agent", "Agenten", "Kosten"]
 cover: "../../assets/blog/serie-cover-bewerbungs-agent-vergleich.png"
 thumb: "../../assets/blog/serie-karte-bewerbungs-agent-vergleich.png"

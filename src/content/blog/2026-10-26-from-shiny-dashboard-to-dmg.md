@@ -3,7 +3,7 @@ title: "A dashboard without a BI tool, packed into a Mac app"
 description: "From report to Shiny dashboard to a Mac app: comparisons, dark mode, PDF export, and where this approach makes sense."
 pubDate: 2026-10-26
 readTime: 9
-category: "Data Engineering"
+category: "Dashboards & Reporting"
 tags: ["Dashboard", "Shiny", "R", "Mac App", "Data Visualization"]
 cover: "../../assets/blog/tm-from-shiny-dashboard-to-dmg-cover.png"
 ---

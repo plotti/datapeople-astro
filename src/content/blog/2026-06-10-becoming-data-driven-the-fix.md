@@ -3,7 +3,7 @@ title: "The two-way bargain between business and data"
 description: "“Can you pull the new FTS numbers?” The message looks like a thirty-second favour. The first part of this pair followed it downstream, into a wrong number baked into an expensive decision, and landed on a single observation: the recurring failure is a question that was never framed properly before the work began."
 pubDate: 2026-06-10
 readTime: 5
-category: "Data Strategy"
+category: "Datenstrategie"
 tags: ["Data Literacy", "Data Culture", "Leadership", "AI"]
 cover: "../../assets/blog/data-driven-02-light.png"
 ---

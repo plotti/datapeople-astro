@@ -3,7 +3,7 @@ title: "Drei Agenten-Crews, eine Aufgabe: FirstMate, DeepSeeks Super-Agent und m
 description: "Drei Multi-Agenten-Systeme bauen dieselbe Web-App mit 20'000 Orten: die Open-Source-Distro FirstMate, DeepSeeks eigener Super-Agent und ein selbst gebauter Nachbau in Claude Code. Gleiches Modell, gleiche Abnahme, dreimal ein anderes Ergebnis – und beim billigsten Kandidaten schaue ich nicht schlecht."
 pubDate: 2026-11-08T09:00:00+01:00
 readTime: 16
-category: "AI Integration"
+category: "Agenten"
 tags: ["DeepSeek", "Super-Agent", "FirstMate", "Multi-Agent", "Claude Code", "Pi", "Agenten", "Coding Agents", "Benchmark"]
 cover: "../../assets/blog/freizeitkarte-cover.jpg"
 series: "Agenten 2026"

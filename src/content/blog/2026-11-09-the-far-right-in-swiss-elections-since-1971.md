@@ -3,7 +3,7 @@ title: "The far right in Swiss elections since 1971"
 description: "The far right in Swiss National Council elections since 1971: 30.3% in 2023, how it is counted, and where it is strong, by canton and commune."
 pubDate: 2026-11-09
 readTime: 4
-category: "Datenstory"
+category: "Datenstorys"
 tags: ["Schweiz", "Wahlen", "Data Visualization"]
 cover: "../../assets/blog/tm-the-far-right-in-swiss-elections-since-1971-cover.png"
 ---

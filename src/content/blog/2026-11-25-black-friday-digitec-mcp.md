@@ -3,7 +3,7 @@ title: "Black Friday mit Preisverlauf: Wie ich mit einem Galaxus-MCP die echten 
 description: "Ein «statt»-Preis ist schnell gedruckt. Ich wollte wissen, welche Produkte drei Monate lang stabil gekostet haben und jetzt wirklich mehr als 30 Prozent günstiger sind. Das offizielle Galaxus-MCP kann das nicht, also ging es mit einem inoffiziellen, Claude Code und etwas Netzwerk-Detektivarbeit weiter. Von 3'345 Black-Friday-Produkten haben sieben den Test bestanden."
 pubDate: 2026-11-25
 readTime: 9
-category: "KI Tools"
+category: "Marketing"
 tags: ["MCP", "Claude Code", "Digitec", "Galaxus", "Black Friday", "Preisverlauf", "GraphQL"]
 cover: "../../assets/blog/digitec-mcp-black-friday-cover.png"
 draft: false

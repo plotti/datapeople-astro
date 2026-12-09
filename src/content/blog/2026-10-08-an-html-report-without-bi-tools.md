@@ -3,7 +3,7 @@ title: "An HTML report without a BI tool"
 description: "An interactive, cross-filtering portfolio report without Tableau or Power BI: generated from code with Quarto and R, styled via a single _brand.yml, and shipped as one standalone 7.6 MB HTML file that opens in any browser – free, versionable and rebuildable."
 pubDate: 2026-10-08
 readTime: 6
-category: "Data Engineering"
+category: "Dashboards & Reporting"
 tags: ["Reporting", "Quarto", "R", "HTML", "Data Visualization"]
 cover: "../../assets/blog/html-report-light.png"
 ---

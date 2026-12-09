@@ -3,7 +3,7 @@ title: "Claude Code günstiger nutzen: Z.ai, Zed und mein 30-Dollar-Setup"
 description: "Claude Pro stösst bei intensiven Coding-Sessions schnell an Limits. Statt einen grösseren Tarif zu buchen: Z.ai mit GLM als zweites Backend in Claude Code, ein Umschalt-Skript, Zed statt Cursor – für insgesamt 30 US-Dollar im Monat."
 pubDate: 2026-09-17
 readTime: 7
-category: "KI Tools"
+category: "KI-Werkzeuge"
 tags: ["Claude Code","Z.ai","Zed","Kostenoptimierung"]
 cover: "../../assets/blog/claude-code-zai-zed.svg"
 ---

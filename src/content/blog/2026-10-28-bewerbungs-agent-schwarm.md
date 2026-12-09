@@ -3,7 +3,7 @@ title: "Was kann ein Schwarm? Der Bewerbungs-Agent mit Claude Managed Agents"
 description: "Derselbe Bewerbungs-Agent als Schwarm in Claude Managed Agents: ein Lead, der seine Workflows selbst schreibt, Matcher, Researcher, Writer und Skeptiker. Mit gemessenen Kosten, Tokens und Laufzeiten."
 pubDate: 2026-10-28T12:00:00+01:00
 readTime: 14
-category: "AI Integration"
+category: "Agenten"
 tags: ["Claude", "Managed Agents", "Multi-Agent", "Agenten", "Automatisierung", "Kosten"]
 cover: "../../assets/blog/serie-cover-bewerbungs-agent-schwarm.png"
 thumb: "../../assets/blog/serie-karte-bewerbungs-agent-schwarm.png"

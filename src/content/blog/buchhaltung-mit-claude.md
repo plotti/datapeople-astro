@@ -3,7 +3,7 @@ title: "Buchhaltung mit Claude: 214 Buchungen, zwei Postfächer und ein langer M
 description: "Die Buchhaltung 2025 unserer kleinen Firma lag im November 2026 noch halbfertig in einer LibreOffice-Tabelle. An einem Montag habe ich sie mit Claude aufgeräumt: Belege in zwei Postfächern gesucht, Beträge abgeglichen, Fehler gefunden und einen Ordner für meinen Geschäftspartner gebaut. Ein Erfahrungsbericht, mit dem, was gut lief, und dem, was ich weiterhin selbst entscheiden muss."
 pubDate: 2026-12-01
 readTime: 11
-category: "KI Tools"
+category: "KI-Werkzeuge"
 tags: ["Claude", "Buchhaltung", "KMU", "LibreOffice", "Automatisierung"]
 cover: "../../assets/blog/buchhaltung-mit-claude-cover.png"
 ---

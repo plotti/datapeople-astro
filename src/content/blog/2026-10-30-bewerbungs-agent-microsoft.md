@@ -3,7 +3,7 @@ title: "Ich bau mir meinen Schwarm komplett selbst: das Microsoft Agent Framewor
 description: "Der Job-Radar ein drittes Mal: mit dem Microsoft Agent Framework, einmal als einzelner Agent mit Skills und einmal als Schwarm mit Hintergrund-Agenten. Dieselben Skills wie bei Pi und Hermes, Regeln als Middleware — und wieder gewinnt der einzelne Agent."
 pubDate: 2026-10-30
 readTime: 11
-category: "AI Integration"
+category: "Agenten"
 tags: ["Microsoft Agent Framework", "Multi-Agent", "Open Source", "DeepSeek", "Agenten", "Skills", "Kosten"]
 cover: "../../assets/blog/serie-cover-bewerbungs-agent-microsoft.png"
 thumb: "../../assets/blog/serie-karte-bewerbungs-agent-microsoft.png"
