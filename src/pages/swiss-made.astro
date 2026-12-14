@@ -1,0 +1,68 @@
+---
+import Layout from "../layouts/Layout.astro";
+import Navigation from "../components/Navigation.astro";
+import Footer from "../components/Footer.astro";
+
+const dimensionen = [
+  {
+    titel: "Wo die KI läuft",
+    text: "Wir betreiben keine eigene Plattform. Die Lösungen, die wir bauen, laufen in der Infrastruktur unserer Kunden: in ihrer Cloud, bevorzugt in Rechenzentren in der Schweiz oder der EU, oder bei Bedarf vollständig auf eigenen Servern.",
+  },
+  {
+    titel: "Welche Rolle die KI spielt",
+    text: "KI ist bei uns ein Baustein, kein Selbstzweck. Wir setzen Sprachmodelle dort ein, wo sie einen klaren Nutzen bringen, und bauen sie in bestehende Datenplattformen, Workflows und Agenten ein. Das Fundament bleiben saubere Daten.",
+  },
+  {
+    titel: "Welche Technologien wir nutzen",
+    text: "Large Language Models und generative KI für Texte, Auswertungen und Agenten, Retrieval-Augmented Generation (RAG), damit Antworten auf den Daten des Kunden beruhen, und klassische Machine-Learning-Modelle für Prognosen, etwa für Kundenwert oder Kündigungswahrscheinlichkeit.",
+  },
+  {
+    titel: "Woher die Modelle kommen",
+    text: "Wir entwickeln keine eigenen Basismodelle. Wir nutzen kommerzielle Closed-Source-Modelle etablierter Anbieter wie Anthropic, OpenAI und Google über gesicherte Schnittstellen, und Open-Weight-Modelle, wenn Daten das Haus nicht verlassen dürfen. Welches Modell zum Einsatz kommt, entscheiden wir mit dem Kunden nach Qualität, Kosten und Datenschutz.",
+  },
+  {
+    titel: "Ob wir Modelle verändern",
+    text: "In aller Regel nicht. Wir steuern das Verhalten der Modelle über Anweisungen, Kontext und RAG. Fine-Tuning setzen wir nur ein, wenn es einen klaren Mehrwert bringt. Prognosemodelle auf Kundendaten trainieren wir für den jeweiligen Kunden und nur auf dessen Daten.",
+  },
+];
+---
+
+<Layout
+  title="Swiss Made Software + AI – Datapeople"
+  description="Datapeople trägt die Labels swiss made software und swiss digital services plus AI. Hier steht, wie wir KI einsetzen: Hosting, Technologien, Herkunft der Modelle und Anpassungen."
+>
+  <Navigation />
+  <main id="main-content" class="px-6 py-20 md:py-28">
+    <div class="mx-auto max-w-3xl">
+      <p class="mb-4 font-sans text-[11px] uppercase tracking-[0.22em] text-[var(--color-ink-muted)]">Swiss Made</p>
+      <h1 class="mb-8 font-serif leading-[1.05]" style="font-size: var(--text-display-lg);">
+        Wie wir KI einsetzen
+      </h1>
+
+      <div class="mb-14 flex flex-wrap items-center gap-6">
+        <a href="https://www.swissmadesoftware.org" target="_blank" rel="noopener" class="transition-opacity hover:opacity-80">
+          <img src="/labels/swiss-made-software.png" alt="Label swiss made software" class="h-9 w-auto" />
+        </a>
+        <a href="https://www.swissmadesoftware.org/about/plus-AI.html" target="_blank" rel="noopener" class="transition-opacity hover:opacity-80">
+          <img src="/labels/swiss-digital-services-plus-ai.svg" alt="Label swiss digital services plus AI" class="h-24 w-auto" />
+        </a>
+      </div>
+
+      <p class="mb-14 max-w-[62ch] font-sans text-lg leading-relaxed text-[var(--color-ink)]">
+        Datapeople trägt die Labels «swiss made software» und «swiss digital services plus AI». Wir sind ein
+        Netzwerk von Datenexpertinnen und Datenexperten aus Schweizer Unternehmen und bauen Datenplattformen,
+        Auswertungen und KI-Lösungen in der Schweiz. Hier beschreiben wir, was KI bei uns konkret heisst.
+      </p>
+
+      <dl class="flex flex-col">
+        {dimensionen.map((d) => (
+          <div class="grid gap-3 border-t border-[var(--color-rule)] py-8 md:grid-cols-[14rem_1fr] md:gap-10">
+            <dt class="font-serif text-xl leading-snug text-[var(--color-ink)]">{d.titel}</dt>
+            <dd class="max-w-[62ch] font-sans text-base leading-relaxed text-[var(--color-ink-muted)] md:text-lg">{d.text}</dd>
+          </div>
+        ))}
+      </dl>
+    </div>
+  </main>
+  <Footer />
+</Layout>
