@@ -117,15 +117,6 @@ Kundin auf dem Weg von der Anzeige ins Abo-System verloren geht. Das ist kein Pr
 eigenen Systemen. Dabei kann eine KI eine gute Gesprächspartnerin sein. Die Arbeit im Busch nimmt sie einem aber nicht
 ab.
 
-## Was nehme ich mit?
-
-1. **Die richtige Frage ist der schwierige Teil.** Das gilt für Kunststudierende genauso wie fürs Marketing. Ein
-   Modell löst die Aufgabe, die man ihm stellt. Welche Frage die richtige ist, entscheidet es nicht.
-2. **Die Antwort auf die Kanalfrage liegt in zwei Systemen.** Kampagnendaten und Abo-Daten müssen zusammenkommen,
-   sonst hilft auch das beste Modell nichts.
-3. **Ein helleres Licht macht die Suche nicht richtiger.** Wer unter der Laterne sucht, findet immer etwas. Die Frage
-   ist, ob es das ist, was er verloren hat.
-
 Ein neues Modell macht die Laterne heller. Die Schlüssel liegen trotzdem im Busch.
 
 Wer tiefer einsteigen will: Lest unbedingt den [ganzen Text von Rachel Thomas](https://www.fast.ai/posts/2026-12-09-problem-finding/). Im
